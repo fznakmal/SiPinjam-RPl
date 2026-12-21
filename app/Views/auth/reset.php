@@ -1,0 +1,3 @@
+<?php use function App\Core\{e,url,csrf_field,icon}; ?>
+<div class="auth-intro"><span class="eyebrow">PEMULIHAN AKUN</span><h2>Password baru</h2><p>Gunakan password minimal 8 karakter yang belum pernah kamu gunakan.</p></div>
+<form method="post" action="<?= url('reset') ?>" class="auth-form"><?= csrf_field() ?><input type="hidden" name="token" value="<?= e($token) ?>"><label for="password" class="form-label app-label">Password baru</label><input type="password" name="password" id="password" minlength="8" required class="form-control app-input"><button class="btn-primary-app auth-submit">Simpan password <?= icon('arrow-right',19) ?></button></form>

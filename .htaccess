@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(bootstrap\.php|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
